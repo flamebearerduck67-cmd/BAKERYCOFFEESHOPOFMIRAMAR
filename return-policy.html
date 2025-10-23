@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Policy - Bakery Coffee Shop of Miramar</title>
+    <meta name="description" content="Return Policy for Bakery Coffee Shop of Miramar LLC">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #8B4513;
+            --primary-light: #A0522D;
+            --secondary: #D2B48C;
+            --accent: #CD853F;
+            --light: #FFF8DC;
+            --dark: #3E2723;
+            --text: #5D4037;
+            --gray: #8D6E63;
+            --border: #E0C9A6;
+            --shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background-color: #fefefe;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.3rem;
+        }
+
+        .logo-text h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+
+        .logo-text p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            letter-spacing: 1px;
+        }
+
+        .policy-content {
+            background: white;
+            padding: 4rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            margin-bottom: 4rem;
+        }
+
+        .policy-header {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .policy-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .policy-meta {
+            color: var(--gray);
+            font-size: 1rem;
+        }
+
+        .policy-section {
+            margin-bottom: 3rem;
+        }
+
+        .policy-section h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border);
+            font-size: 1.5rem;
+        }
+
+        .policy-section p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .policy-section ul {
+            margin-left: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .policy-section li {
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .highlight-box {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+            margin: 2rem 0;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .step {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--light);
+            border-radius: 8px;
+        }
+
+        .step-number {
+            background-color: var(--accent);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 4rem 0 2rem;
+            text-align: center;
+        }
+
+        .copyright {
+            padding-top: 3rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 2rem;
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .back-link i {
+            margin-right: 8px;
+        }
+
+        .back-link:hover {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .policy-content {
+                padding: 2.5rem;
+            }
+
+            .policy-header h2 {
+                font-size: 2rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo {
+                margin-bottom: 1rem;
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .policy-content {
+                padding: 2rem;
+            }
+
+            .policy-header h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Bakery Coffee Shop</h1>
+                        <p>Return Policy</p>
+                    </div>
+                </div>
+                <a href="index.html" class="back-link">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="policy-content">
+            <div class="policy-header">
+                <h2>Satisfaction Guarantee</h2>
+                <p class="policy-meta"><strong>Last Updated:</strong> January 1, 2025</p>
+            </div>
+
+            <div class="policy-section">
+                <h3>1. Our Commitment to Quality</h3>
+                <p>At Bakery Coffee Shop of Miramar, we take pride in the quality of our products and are committed to your complete satisfaction. If you're not happy with your purchase, we're here to make it right.</p>
+                <p>Please read this policy carefully to understand our procedures for returns, exchanges, and quality concerns.</p>
+            </div>
+
+            <div class="policy-section">
+                <h3>2. Quality Concerns</h3>
+                <p>If you receive a product that doesn't meet our quality standards, please contact us immediately. We stand behind the quality of our baked goods and beverages.</p>
+
+                <h4>We Will Replace</h4>
+                <ul>
+                    <li>Products that are stale or not fresh</li>
+                    <li>Incorrect orders or missing items</li>
+                    <li>Products with quality issues</li>
+                    <li>Coffee beverages not made to your specifications</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <p><strong>Important:</strong> For quality concerns, please notify us within 2 hours of purchase or delivery. We may require the product to be returned for inspection.</p>
+                </div>
+            </div>
+
+            <div class="policy-section">
+                <h3>3. Perishable Goods Policy</h3>
+                <p>Due to the perishable nature of our products, we generally do not accept returns of food items that have been consumed or partially consumed. However, we will address any quality concerns promptly and fairly.</p>
+            </div>
+
+            <div class="policy-section">
+                <h3>4. Catering & Special Orders</h3>
+                <p>For catering orders and special requests:</p>
+                <ul>
+                    <li>Cancellations must be made 48 hours in advance for full refund</li>
+                    <li>Changes to orders must be requested 24 hours in advance</li>
+                    <li>Special order deposits are non-refundable if cancellation occurs within 24 hours</li>
+                </ul>
+            </div>
+
+            <div class="policy-section">
+                <h3>5. Gift Cards & Merchandise</h3>
+                <p>Gift cards are non-refundable and cannot be redeemed for cash. Bakery merchandise (mugs, apparel, etc.) may be returned within 14 days with original packaging and receipt.</p>
+            </div>
+
+            <div class="policy-section">
+                <h3>6. How to Report an Issue</h3>
+                <p>If you have a concern about your order, please follow these steps:</p>
+
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h4>Contact Us</h4>
+                        <p>Call or visit us as soon as possible with your receipt</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h4>Describe Issue</h4>
+                        <p>Let us know what happened with your order</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h4>Bring Item</h4>
+                        <p>If possible, bring the remaining product for inspection</p>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h4>Receive Resolution</h4>
+                        <p>We'll provide a replacement, credit, or refund as appropriate</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="policy-section">
+                <h3>7. Refunds</h3>
+                <p>Refunds will be processed to the original method of payment when applicable. Processing times may vary depending on your financial institution.</p>
+                <p>For cash purchases, refunds will be provided in cash at our bakery location.</p>
+            </div>
+
+            <div class="policy-section">
+                <h3>8. Contact Us</h3>
+                <p>If you have any questions about our Satisfaction Guarantee, please contact us:</p>
+                <p><strong>BAKERY COFFEE SHOP OF MIRAMAR, LLC</strong><br>
+                16367 Miramar Parkway<br>
+                Miramar, FL 33027<br>
+                United States<br>
+                Email: info@bakerymiramar.com<br>
+                Phone: (954) 327-8815<br>
+                Hours: Monday-Friday, 6:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BAKERY COFFEE SHOP OF MIRAMAR, LLC - 16367 Miramar Parkway, Miramar, FL 33027 - All rights reserved.</p>
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
